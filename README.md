@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
-  <img alt="Real-Fruit-Snacks. Built local-first. Sixteen active open-source tools across Rust, Python, C#, PowerShell, TypeScript, and Go—stepping through each tool's input and output from screen-mark to shell-tunnel" src="assets/board-light.svg" width="100%">
+  <img alt="Real-Fruit-Snacks. Built local-first. Seventeen active open-source tools across Rust, Python, C#, PowerShell, TypeScript, and Go—stepping through each tool's input and output from screen-mark to disk-sift" src="assets/board-light.svg" width="100%">
 </picture>
 
 Local-first open-source software across Rust, Python, C#, PowerShell, TypeScript, and Go: desktop utilities, Windows networking clients, Kali Linux workflows, and offline browser apps with zero accounts, zero tracking, and plain inputs and outputs. The interactive catalog lives at **[real-fruit-snacks.github.io](https://real-fruit-snacks.github.io/)** (front door: **[rfs.tools](https://rfs.tools/)**).
@@ -23,6 +23,7 @@ Local-first open-source software across Rust, Python, C#, PowerShell, TypeScript
 | [**cred-spray**](https://github.com/Real-Fruit-Snacks/cred-spray)<br><sub>Python · Windows, Linux</sub> | Bounded, protocol-aware credential spraying |
 | [**ad-sweep**](https://github.com/Real-Fruit-Snacks/ad-sweep)<br><sub>Rust · Windows, Linux</sub> | Runs isolated Active Directory enumeration with NetExec |
 | [**shell-tunnel**](https://github.com/Real-Fruit-Snacks/shell-tunnel)<br><sub>Go · Windows, Linux</sub> | Static SSH server for bind and reverse shells, PTY and SFTP |
+| [**disk-sift**](https://github.com/Real-Fruit-Snacks/disk-sift)<br><sub>Rust · Windows</sub> | Find large files and unused apps on Windows drives |
 
 Supporting repositories: [rfs-brand](https://github.com/Real-Fruit-Snacks/rfs-brand) (Cyclorama Dawn brand system, marks, and repo cover tools), [rfs-themes](https://github.com/Real-Fruit-Snacks/rfs-themes) (Cyclorama Dawn themes and ports for everyday apps), and [rfs.tools](https://rfs.tools/) (the single-page front door).
 
