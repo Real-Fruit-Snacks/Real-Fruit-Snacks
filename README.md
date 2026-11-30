@@ -13,8 +13,8 @@ Local-first open-source software across Rust, Python, C#, PowerShell, TypeScript
 | [**certapi**](https://github.com/Real-Fruit-Snacks/certapi)<br><sub>C# · Windows</sub> | mTLS API client for the Windows certificate store |
 | [**identity-gen**](https://github.com/Real-Fruit-Snacks/identity-gen)<br><sub>HTML · Browser</sub> | Offline generator for throwaway signup identities |
 | [**amazon-order-sync**](https://github.com/Real-Fruit-Snacks/amazon-order-sync)<br><sub>Rust · Windows, Linux</sub> | Syncs your Amazon orders into local Markdown notes |
-| [**powershell-toolbox**](https://github.com/Real-Fruit-Snacks/powershell-toolbox)<br><sub>PowerShell · Windows</sub> | A grab-bag of my PowerShell scripts, each one standalone |
-| [**pwn-broker**](https://github.com/Real-Fruit-Snacks/pwn-broker)<br><sub>Python · Kali Linux</sub> | Keeps a box's targets, notes, creds, and tools in order |
+| [**powershell-toolbox**](https://github.com/Real-Fruit-Snacks/powershell-toolbox)<br><sub>PowerShell · Windows</sub> | PowerShell scripts that list, review and prune GitHub repos |
+| [**pwn-broker**](https://github.com/Real-Fruit-Snacks/pwn-broker)<br><sub>Python · Kali Linux</sub> | Keeps HackTheBox targets, notes, creds, and tools in order |
 | [**pwn-shop**](https://github.com/Real-Fruit-Snacks/pwn-shop)<br><sub>Python · Kali Linux</sub> | Tool packages for pwn-broker, built from upstream releases |
 | [**pwn-playbooks**](https://github.com/Real-Fruit-Snacks/pwn-playbooks)<br><sub>Markdown · Kali Linux</sub> | Playbooks for pwn-broker: read into the note, fill in, run |
 | [**pwn-report**](https://github.com/Real-Fruit-Snacks/pwn-report)<br><sub>Python · Kali Linux</sub> | Private, evidence-linked reports from pwn-broker archives |
