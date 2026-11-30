@@ -181,9 +181,18 @@ TOOLS = [
         "PTY shell, SFTP & `-L`/`-R`/`-D` via ssh",
         ("shell-", "tunnel"),
     ),
+    (
+        "disk-sift",
+        "Rust",
+        "Windows",
+        "Find large files and unused apps on Windows drives",
+        "fixed NTFS drive (`C:\\`)",
+        "ranked caches, old files & unused apps",
+        ("disk-", "sift"),
+    ),
 ]
 
-# 16-step smooth Cyclorama Dawn gel spectrum (zero blown-out white cliff):
+# 17-step smooth Cyclorama Dawn gel spectrum (zero blown-out white cliff):
 # Obsidian Steel -> Glacial Steel -> Horizon Break -> Beacon Orange -> Golden Dawn Crest
 # Tuple: (wash_start, wash_mid, dark_bar, light_bar)
 CHANNEL_GELS = [
@@ -199,10 +208,11 @@ CHANNEL_GELS = [
     ("#1B1922", "#6A3F3A", "#DF6B30", "#B24B18"),  # 10 pwn-playbooks
     ("#1F151A", "#823622", "#EB6C2B", "#C44D14"),  # 11 pwn-report
     ("#221213", "#983718", "#F06E2B", "#D15316"),  # 12 open-file
-    ("#28140E", "#BC4A1B", "#F89048", "#CC601C"),  # 13 hash-bait
-    ("#2B170F", "#C95922", "#FCA45C", "#BE641E"),  # 14 cred-spray
-    ("#2E1A11", "#D4692C", "#FFB872", "#B06620"),  # 15 ad-sweep
-    ("#311E13", "#DE7A38", "#FFCC8C", "#A16622"),  # 16 shell-tunnel
+    ("#261310", "#AE421A", "#F5823E", "#CF5A19"),  # 13 hash-bait
+    ("#29150E", "#C1501D", "#FA974F", "#C4621D"),  # 14 cred-spray
+    ("#2C170F", "#CD5F25", "#FDAA62", "#B8651F"),  # 15 ad-sweep
+    ("#2F1B11", "#D76E2F", "#FFBE78", "#AC6621"),  # 16 shell-tunnel
+    ("#321F14", "#E07D3A", "#FFD192", "#9E6622"),  # 17 disk-sift
 ]
 
 # Cyclorama Dawn — Steel & Beacon Orange (LX 263 Dark / LX 512 Alabaster Day)
