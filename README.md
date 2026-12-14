@@ -1,39 +1,46 @@
+# Real-Fruit-Snacks
+
+Explore local-first tools for desktop, browser and terminal
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
-  <img alt="Real-Fruit-Snacks. Built local-first. Seventeen active open-source tools across Rust, Python, C#, PowerShell, TypeScript, and Go—stepping through each tool's input and output from screen-mark to disk-sift" src="assets/board-light.svg" width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/cover-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/cover-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/cover-light.svg#sunrise">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cover-dark.svg#sunrise">
+  <img src="docs/assets/cover-dark.svg" width="100%" alt="Real-Fruit-Snacks. Built local-first. The sun rises over an alpine lake.">
 </picture>
 
-Local-first open-source software across Rust, Python, C#, PowerShell, TypeScript, and Go: desktop utilities, Windows networking clients, Kali Linux workflows, and offline browser apps with zero accounts, zero tracking, and plain inputs and outputs. The interactive catalog lives at **[real-fruit-snacks.github.io](https://real-fruit-snacks.github.io/)** (front door: **[rfs.tools](https://rfs.tools/)**).
+[Browse the catalog](https://real-fruit-snacks.github.io/#catalog) ·
+[All repositories](https://real-fruit-snacks.github.io/#repositories) ·
+[rfs.tools](https://rfs.tools/)
 
-| Tool | What it does |
-|---|---|
-| [**screen-mark**](https://github.com/Real-Fruit-Snacks/screen-mark)<br><sub>Rust · Windows, Linux</sub> | Screenshot capture and annotation in pure Rust |
-| [**port-sync**](https://github.com/Real-Fruit-Snacks/port-sync)<br><sub>Rust · Windows</sub> | Keeps qBittorrent's port synced to Proton VPN |
-| [**carify**](https://github.com/Real-Fruit-Snacks/carify)<br><sub>sh, PowerShell · Windows, macOS, Linux</sub> | Convert video for Uconnect USB playback, via ffmpeg |
-| [**certapi**](https://github.com/Real-Fruit-Snacks/certapi)<br><sub>C# · Windows</sub> | mTLS API client for the Windows certificate store |
-| [**identity-gen**](https://github.com/Real-Fruit-Snacks/identity-gen)<br><sub>HTML · Browser</sub> | Offline generator for throwaway signup identities |
-| [**amazon-order-sync**](https://github.com/Real-Fruit-Snacks/amazon-order-sync)<br><sub>Rust · Windows, Linux</sub> | Syncs your Amazon orders into local Markdown notes |
-| [**powershell-toolbox**](https://github.com/Real-Fruit-Snacks/powershell-toolbox)<br><sub>PowerShell · Windows</sub> | PowerShell scripts that list, review and prune GitHub repos |
-| [**pwn-broker**](https://github.com/Real-Fruit-Snacks/pwn-broker)<br><sub>Python · Kali Linux</sub> | Keeps HackTheBox targets, notes, creds, and tools in order |
-| [**pwn-shop**](https://github.com/Real-Fruit-Snacks/pwn-shop)<br><sub>Python · Kali Linux</sub> | Tool packages for pwn-broker, built from upstream releases |
-| [**pwn-playbooks**](https://github.com/Real-Fruit-Snacks/pwn-playbooks)<br><sub>Markdown · Kali Linux</sub> | Playbooks for pwn-broker: read into the note, fill in, run |
-| [**pwn-report**](https://github.com/Real-Fruit-Snacks/pwn-report)<br><sub>Python · Kali Linux</sub> | Private, evidence-linked reports from pwn-broker archives |
-| [**open-file**](https://github.com/Real-Fruit-Snacks/open-file)<br><sub>TypeScript · Browser</sub> | Learn and play chess in your browser, offline |
-| [**hash-bait**](https://github.com/Real-Fruit-Snacks/hash-bait)<br><sub>Rust · Windows, Linux</sub> | Drop poisoned shortcuts on SMB shares to coerce NTLM hashes |
-| [**cred-spray**](https://github.com/Real-Fruit-Snacks/cred-spray)<br><sub>Python · Windows, Linux</sub> | Bounded, protocol-aware credential spraying |
-| [**ad-sweep**](https://github.com/Real-Fruit-Snacks/ad-sweep)<br><sub>Rust · Windows, Linux</sub> | Runs isolated Active Directory enumeration with NetExec |
-| [**shell-tunnel**](https://github.com/Real-Fruit-Snacks/shell-tunnel)<br><sub>Go · Windows, Linux</sub> | Static SSH server for bind and reverse shells, PTY and SFTP |
-| [**disk-sift**](https://github.com/Real-Fruit-Snacks/disk-sift)<br><sub>Rust · Windows</sub> | Find large files and unused apps on Windows drives |
+## Try a project
 
-Supporting repositories: [rfs-brand](https://github.com/Real-Fruit-Snacks/rfs-brand) (Cyclorama Dawn brand system, marks, and repo cover tools), [rfs-themes](https://github.com/Real-Fruit-Snacks/rfs-themes) (Cyclorama Dawn themes and ports for everyday apps), and [rfs.tools](https://rfs.tools/) (the single-page front door).
+Play chess in [Open File](https://real-fruit-snacks.github.io/open-file/) or
+create a fictional profile and avatar in [Identity Gen](https://real-fruit-snacks.github.io/identity-gen/).
+Both run in your browser and work offline after the first visit.
 
-### Core principles
+- **Desktop.** [Screen Mark](https://real-fruit-snacks.github.io/screen-mark/) turns screenshots into annotated PNGs.
+  [Disk Sift](https://real-fruit-snacks.github.io/disk-sift/) finds large files on Windows drives.
+- **Exports.** [Carify](https://real-fruit-snacks.github.io/carify/) prepares videos for Uconnect.
+  [Amazon Order Sync](https://real-fruit-snacks.github.io/amazon-order-sync/) saves orders as Markdown.
+- **Networking.** [CertAPI](https://real-fruit-snacks.github.io/certapi/) sends requests with a Windows certificate.
+  [Port Sync](https://real-fruit-snacks.github.io/port-sync/) keeps qBittorrent’s port in sync with Proton VPN.
+- **Development.** [PowerShell Toolbox](https://real-fruit-snacks.github.io/powershell-toolbox/) builds a digest of your GitHub repositories.
+  [Stage Floor](https://real-fruit-snacks.github.io/stage-floor/) puts your T3 Code agents in a pixel art studio.
 
-- **Local-first by default:** Software runs on your machine against your own files, certs, and processes—not behind a cloud service.
-- **No accounts or tracking:** Zero signups, zero telemetry beacons, and zero third-party analytics.
-- **Source-first on GitHub:** Every active project is public, inspectable, and documented plainly beside its real inputs and outputs.
-- **Direct downloads & reproducible setups:** Releases, source builds, and scripted setups stay straightforward without vendor lock-in.
+## Documentation
 
-Issues and pull requests are welcome on any active repository. If one of these tools saves you time, you can [sponsor me](https://github.com/sponsors/Real-Fruit-Snacks).
+Open a tool in the catalog for an example, its project page and its source.
+Check the project’s setup guide for platform support and any accounts it uses.
 
-<sub>The board above is generated by [`art/make-board.py`](art/make-board.py) in Big Shoulders Stencil, Albert Sans, and Azeret Mono.</sub>
+Use the [brand manual](https://real-fruit-snacks.github.io/rfs-brand/) for icons and colors,
+get [themes for your editor](https://real-fruit-snacks.github.io/rfs-themes/)
+or [build the profile artwork](docs/PROFILE.md).
+
+Send issues and pull requests to the project they concern.
+You can also [sponsor my work](https://github.com/sponsors/Real-Fruit-Snacks).
+
+## License
+
+Check each repository for the license that applies to its code and assets.

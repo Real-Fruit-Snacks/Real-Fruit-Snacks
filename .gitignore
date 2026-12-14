@@ -1,0 +1,7 @@
+# Local instructions and working files
+AGENTS.md
+AGENTS.override.md
+.codex/
+__pycache__/
+.venv/
+/brand-source/
