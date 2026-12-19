@@ -3,16 +3,19 @@
 Explore local-first tools for desktop, browser and terminal
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/cover-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/cover-dark.svg">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/valley-light.png">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="docs/assets/valley-dark.png">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="docs/assets/valley-light.svg#sunrise">
+  <source media="(max-width: 700px)" srcset="docs/assets/valley-dark.svg#sunrise">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/cover-light.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/cover-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/cover-light.svg#sunrise">
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cover-dark.svg#sunrise">
-  <img src="docs/assets/cover-dark.svg" width="100%" alt="Real-Fruit-Snacks. Built local-first. The sun rises over an alpine lake.">
+  <img src="docs/assets/cover-dark.svg" width="100%" alt="An orange sunrise reflected in an alpine lake between steel-blue peaks.">
 </picture>
 
-[Browse the catalog](https://real-fruit-snacks.github.io/#catalog) ·
-[All repositories](https://real-fruit-snacks.github.io/#repositories) ·
-[rfs.tools](https://rfs.tools/)
+[Browse tools](https://real-fruit-snacks.github.io/#catalog) ·
+[All repositories](https://real-fruit-snacks.github.io/#repositories)
 
 ## Try a project
 
@@ -22,21 +25,24 @@ Both run in your browser and work offline after the first visit.
 
 - **Desktop.** [Screen Mark](https://real-fruit-snacks.github.io/screen-mark/) turns screenshots into annotated PNGs.
   [Disk Sift](https://real-fruit-snacks.github.io/disk-sift/) finds large files on Windows drives.
-- **Exports.** [Carify](https://real-fruit-snacks.github.io/carify/) prepares videos for Uconnect.
-  [Amazon Order Sync](https://real-fruit-snacks.github.io/amazon-order-sync/) saves orders as Markdown.
+- **Files.** [Carify](https://real-fruit-snacks.github.io/carify/) prepares videos for Uconnect.
+  [PrivacyNotes Backup Opener](https://real-fruit-snacks.github.io/privacynotes-backup-opener/) opens a backup offline.
+- **Automation.** [Amazon Order Sync](https://real-fruit-snacks.github.io/amazon-order-sync/) saves orders as Markdown.
+  [PowerShell Toolbox](https://real-fruit-snacks.github.io/powershell-toolbox/) builds a digest of your GitHub repositories.
 - **Networking.** [CertAPI](https://real-fruit-snacks.github.io/certapi/) sends requests with a Windows certificate.
   [Port Sync](https://real-fruit-snacks.github.io/port-sync/) keeps qBittorrent’s port in sync with Proton VPN.
-- **Development.** [PowerShell Toolbox](https://real-fruit-snacks.github.io/powershell-toolbox/) builds a digest of your GitHub repositories.
-  [Stage Floor](https://real-fruit-snacks.github.io/stage-floor/) puts your T3 Code agents in a pixel art studio.
+- **Development.** [pwn-term](https://real-fruit-snacks.github.io/pwn-term/) puts two terminal sessions side by side.
+  [Stage Floor](https://real-fruit-snacks.github.io/stage-floor/) shows T3 Code agents in a pixel art studio.
 
 ## Documentation
 
-Open a tool in the catalog for an example, its project page and its source.
+See each tool in use at [rfs.tools](https://rfs.tools/#projects) and follow its link to the source.
 Check the project’s setup guide for platform support and any accounts it uses.
 
-Use the [brand manual](https://real-fruit-snacks.github.io/rfs-brand/) for icons and colors,
-get [themes for your editor](https://real-fruit-snacks.github.io/rfs-themes/)
-or [build the profile artwork](docs/PROFILE.md).
+Explore the [brand manual](https://real-fruit-snacks.github.io/rfs-brand/),
+get [editor themes](https://real-fruit-snacks.github.io/rfs-themes/) or download
+[Afterglow wallpapers and films](https://real-fruit-snacks.github.io/rfs-brand/#library).
+The [artwork guide](docs/PROFILE.md) explains how to build this profile’s covers.
 
 Send issues and pull requests to the project they concern.
 You can also [sponsor my work](https://github.com/sponsors/Real-Fruit-Snacks).
