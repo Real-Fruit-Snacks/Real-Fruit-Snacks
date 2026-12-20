@@ -2,9 +2,11 @@
 
 import argparse
 import importlib.util
+import struct
 import sys
 import tomllib
 from pathlib import Path
+from xml.etree import ElementTree
 
 HERE = Path(__file__).resolve().parent
 ASSETS = HERE.parent / "docs" / "assets"
@@ -79,8 +81,16 @@ def render(brand):
         )
         for stem, image in (("cover", svg), ("valley", compact)):
             image = image.replace("<svg ", '<svg id="sunrise" ', 1)
+            # Every <picture> source must reserve the same space on GitHub.
+            root = ElementTree.fromstring(image)
+            if (root.get("width"), root.get("height"), root.get("viewBox")) != (
+                "1200", "560", "0 0 1200 560"
+            ):
+                raise ValueError(f"Expected a 1200 × 560 frame for {stem}-{theme}.svg")
             yield ASSETS / f"{stem}-{theme}.svg", image.encode("utf-8")
             still = resvg_py.svg_to_bytes(svg_string=image, skip_system_fonts=True)
+            if len(still) < 24 or struct.unpack_from(">II", still, 16) != (1200, 560):
+                raise ValueError(f"Expected a 1200 × 560 frame for {stem}-{theme}.png")
             yield ASSETS / f"{stem}-{theme}.png", bytes(still)
 
 
@@ -109,7 +119,7 @@ def main():
                 path.write_bytes(data)
             print(f"[ok] {path.name} {'matches' if args.check else 'written'}")
         return int(errors > 0)
-    except (OSError, ImportError, ValueError, KeyError) as error:
+    except (OSError, ImportError, ValueError, KeyError, ElementTree.ParseError) as error:
         print(f"[x] Could not build the profile covers. {error}", file=sys.stderr)
         print("[i] Check the brand files and dependencies in docs/PROFILE.md.", file=sys.stderr)
         return 1
