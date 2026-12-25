@@ -2,7 +2,7 @@
 
 import argparse
 import importlib.util
-import struct
+import io
 import sys
 import tomllib
 from pathlib import Path
@@ -23,9 +23,21 @@ def landscape(art, theme):
     )
 
 
-def render(brand):
+def still(svg):
+    """Rasterize the settled frame. Quality 90 keeps the thin contour lines."""
     import resvg_py
+    from PIL import Image
 
+    png = resvg_py.svg_to_bytes(svg_string=svg, skip_system_fonts=True)
+    with Image.open(io.BytesIO(bytes(png))) as image:
+        if image.size != (1200, 560):
+            raise ValueError(f"Expected a 1200 × 560 frame, got {image.size}")
+        output = io.BytesIO()
+        image.save(output, "WEBP", quality=90, method=6)
+    return output.getvalue()
+
+
+def render(brand):
     script = brand / "tools" / "make-org-art.py"
     spec = importlib.util.spec_from_file_location("org_art", script)
     art = importlib.util.module_from_spec(spec)
@@ -88,10 +100,7 @@ def render(brand):
             ):
                 raise ValueError(f"Expected a 1200 × 560 frame for {stem}-{theme}.svg")
             yield ASSETS / f"{stem}-{theme}.svg", image.encode("utf-8")
-            still = resvg_py.svg_to_bytes(svg_string=image, skip_system_fonts=True)
-            if len(still) < 24 or struct.unpack_from(">II", still, 16) != (1200, 560):
-                raise ValueError(f"Expected a 1200 × 560 frame for {stem}-{theme}.png")
-            yield ASSETS / f"{stem}-{theme}.png", bytes(still)
+            yield ASSETS / f"{stem}-{theme}.webp", still(image)
 
 
 def main():

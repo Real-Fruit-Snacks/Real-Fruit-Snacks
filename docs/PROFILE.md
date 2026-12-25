@@ -22,7 +22,7 @@ uses the same [brand revision](https://github.com/Real-Fruit-Snacks/rfs-brand/tr
 4. Install the rendering dependencies with `python -m pip install -r art/requirements.txt`.
 5. Verify the artwork with `python art/profile.py brand-source --check`.
 
-The check compares four SVGs and their four PNG stills, then confirms that
+The check compares four SVGs and their four WebP stills, then confirms that
 the README references all eight files. It also checks the frame size so
 switching themes or motion preferences keeps the text below the cover in
 place. The check leaves the repository unchanged.
@@ -40,7 +40,7 @@ and the workflow together.
 - With normal motion the sun and rings rise together while the reflection
   brightens. The scene settles after 1.22 seconds.
   Only the `#sunrise` image URL enables the animation. Readers who
-  prefer reduced motion get the matching PNG. An image viewer that ignores
+  prefer reduced motion get the matching still. An image viewer that ignores
   the fragment displays the final frame immediately.
 - For the repository’s social preview, use the
   [1280 × 640 still](https://github.com/Real-Fruit-Snacks/rfs-brand/blob/a33b4b7862eb52ff3a6c88f0c0e42a31d8debe6b/brand/social/rfs-social-org-dark-1280x640.png).

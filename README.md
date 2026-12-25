@@ -3,12 +3,12 @@
 Explore local-first tools for desktop, browser and terminal
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/valley-light.png">
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="docs/assets/valley-dark.png">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/valley-light.webp">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="docs/assets/valley-dark.webp">
   <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="docs/assets/valley-light.svg#sunrise">
   <source media="(max-width: 700px)" srcset="docs/assets/valley-dark.svg#sunrise">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/cover-light.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/cover-dark.png">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/assets/cover-light.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/cover-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/cover-light.svg#sunrise">
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cover-dark.svg#sunrise">
   <img src="docs/assets/cover-dark.svg" width="100%" alt="An orange sunrise reflected in an alpine lake between steel-blue peaks.">
