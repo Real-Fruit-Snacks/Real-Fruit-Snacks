@@ -46,6 +46,6 @@ and the workflow together.
   [1280 × 640 still](https://github.com/Real-Fruit-Snacks/rfs-brand/blob/a33b4b7862eb52ff3a6c88f0c0e42a31d8debe6b/brand/social/rfs-social-org-dark-1280x640.png).
   Check the crop at 400 px wide after replacing it in GitHub settings.
 
-The [tool catalog](https://real-fruit-snacks.github.io/) owns the full index.
+The [tool catalog](https://rfs.tools/) owns the full index.
 Keep the profile examples short and link to the project pages so platform
 requirements and downloads stay with each project.

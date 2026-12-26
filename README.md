@@ -14,8 +14,8 @@ Explore local-first tools for desktop, browser and terminal
   <img src="docs/assets/cover-dark.svg" width="100%" alt="An orange sunrise reflected in an alpine lake between steel-blue peaks.">
 </picture>
 
-[Browse tools](https://real-fruit-snacks.github.io/#catalog) ·
-[All repositories](https://real-fruit-snacks.github.io/#repositories)
+[Browse tools](https://rfs.tools/#projects) ·
+[All repositories](https://github.com/Real-Fruit-Snacks?tab=repositories)
 
 ## Try a project
 
