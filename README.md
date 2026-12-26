@@ -49,4 +49,4 @@ You can also [sponsor my work](https://github.com/sponsors/Real-Fruit-Snacks).
 
 ## License
 
-Check each repository for the license that applies to its code and assets.
+[MIT](LICENSE) for this repository, artwork included. The RFS name and logo are not covered. Check each repository for the license that applies to its code and assets.
