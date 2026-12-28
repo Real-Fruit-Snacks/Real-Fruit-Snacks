@@ -11,14 +11,14 @@ fonts or scripts.
 
 Use Python 3.13 in a virtual environment. Run these commands from the profile
 repository root. The [profile workflow](../.github/workflows/check.yml)
-uses the same [brand revision](https://github.com/Real-Fruit-Snacks/rfs-brand/tree/a33b4b7862eb52ff3a6c88f0c0e42a31d8debe6b).
+uses the same [brand revision](https://github.com/Real-Fruit-Snacks/rfs-brand/tree/1990603c1be293eb74d6d256f26f0b3a9c70eaaa).
 
 1. Clone the brand repository into a local folder with
    `git clone --filter=blob:none --no-checkout https://github.com/Real-Fruit-Snacks/rfs-brand.git brand-source`.
 2. Select the generator, fonts, settings and color tokens with
    `git -C brand-source sparse-checkout set --no-cone /tools/ /brand/org.toml /brand/tokens/rfs.tokens.json`.
 3. Check out the pinned files with
-   `git -C brand-source checkout --detach a33b4b7862eb52ff3a6c88f0c0e42a31d8debe6b`.
+   `git -C brand-source checkout --detach 1990603c1be293eb74d6d256f26f0b3a9c70eaaa`.
 4. Install the rendering dependencies with `python -m pip install -r art/requirements.txt`.
 5. Verify the artwork with `python art/profile.py brand-source --check`.
 
@@ -43,7 +43,7 @@ and the workflow together.
   prefer reduced motion get the matching still. An image viewer that ignores
   the fragment displays the final frame immediately.
 - For the repository’s social preview, use the
-  [1280 × 640 still](https://github.com/Real-Fruit-Snacks/rfs-brand/blob/a33b4b7862eb52ff3a6c88f0c0e42a31d8debe6b/brand/social/rfs-social-org-dark-1280x640.png).
+  [1280 × 640 still](https://github.com/Real-Fruit-Snacks/rfs-brand/blob/1990603c1be293eb74d6d256f26f0b3a9c70eaaa/brand/social/rfs-social-org-dark-1280x640.png).
   Check the crop at 400 px wide after replacing it in GitHub settings.
 
 The [tool catalog](https://rfs.tools/) owns the full index.
